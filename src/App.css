@@ -1,0 +1,107 @@
+.app {
+  display: flex;
+  overflow: hidden;
+}
+
+.nav-container {
+  min-width: 250px;
+  width: 260px;
+  height: 100vh;
+  background-color: #001529;
+}
+
+.logo-container {
+  background-color: #001529;
+  display: flex;
+  align-items: center;
+  padding: 20px;
+}
+
+.logo {
+  margin: 0 0 0 15px !important;
+}
+
+.logo a {
+  color: white;
+}
+
+.main {
+  flex: 0.8;
+  padding: 20px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: "50px";
+}
+.navbar {
+  flex: 0.2;
+  background-color: rgb(0, 21, 41);
+}
+
+.routes {
+  padding: 20px;
+  flex: 1;
+}
+
+.footer {
+  background: #10203f;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  align-items: center;
+}
+.Home-heading-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.home-title {
+  margin: 0 !important;
+}
+
+.show-more {
+  margin: 0 !important;
+}
+
+.crypto-image {
+  
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.news-card {
+  border: none;
+  border-radius: 12px;
+  transition: transform 0.2s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-4px);
+}
+
+.news-title {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.news-description {
+  font-size: 14px;
+  color: #555;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.auth-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100vw;
+}

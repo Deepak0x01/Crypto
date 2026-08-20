@@ -1,0 +1,38 @@
+.nav-container {
+  position: fixed;     /* navbar will stay in one place */
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100vh;
+  z-index: 1000;
+}
+
+.custom-navbar {
+  height: 100%;
+  width: 100%;
+  align-items: flex-start !important;
+  padding: 20px 15px;
+}
+
+.custom-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start !important;
+  height: 100%;
+  width: 100%;
+  padding: 0;
+}
+
+.custom-container .navbar-collapse {
+  display: block !important;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.custom-container .nav-link {
+  color: white !important;
+  padding: 12px 0;
+  font-size: 16px;
+}
+
